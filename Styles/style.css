@@ -35,7 +35,7 @@ button { font: inherit; }
 .menu-toggle { display: none; background: none; border: 0; padding: 9px; color: var(--paper); }
 .menu-toggle span { display: block; width: 24px; height: 2px; background: currentColor; margin: 5px 0; transition: transform .2s ease; }
 .hero { min-height: 740px; height: min(840px, 100svh); min-height: 680px; position: relative; display: flex; align-items: center; isolation: isolate; background: #32352b; }
-.hero-image { position: absolute; z-index: -2; inset: 0; background-image: url("https://r2.mcpedl.com/users/149399/1713af63b7cced320ae3eef781d659e7.png"); background-size: cover; background-position: center 45%; filter: saturate(.78) contrast(1.08); transform: scale(1.015); }
+.hero-image { position: absolute; z-index: -2; inset: 0; background-image: url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png"); background-size: cover; background-position: center 45%; filter: saturate(.78) contrast(1.08); transform: scale(1.015); }
 .hero-shade { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(14,17,14,.95) 0%, rgba(14,17,14,.77) 42%, rgba(14,17,14,.14) 100%), linear-gradient(0deg, rgba(14,17,14,.84), transparent 37%); }
 .hero-content { width: min(650px, 75vw); margin: 80px 0 0 12.4vw; }
 .eyebrow, .overline, .section-kicker, .game-tag { margin: 0; font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
