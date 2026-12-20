@@ -10,9 +10,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../Styles/style.css">
+  <link rel="stylesheet" href="../Styles/legacy.css">
   <script src="../Scripts/main.js" defer></script>
 </head>
-<body>
+<body data-component-root="../">
   <div class="site-shell">
     <div id="site-header"></div>
     <main>
@@ -40,8 +41,8 @@
           <div><span class="game-tag">A PREQUEL AND A BIGGER WORLD</span><h3>SANDY STATE STORIES 3</h3><p>Published on 3 December 2021, SSS3 was described as a prequel to SSS2. Its release notes highlighted a large open world, interactive storytelling, an in-map economy, trading shop and RPG-style background music.</p><a class="inline-link" href="https://mcpedl.com/sandy-state-stories-3/" target="_blank" rel="noopener">Read the original SSS3 page <span>↗</span></a></div>
         </div>
         <div class="archive-entry">
-          <span class="archive-date">2024</span>
-          <div><span class="game-tag">THE ORIGINAL TRILOGY</span><h3>COMPLETE TRILOGY</h3><p>The first three entries were brought together as Sandy State Stories: Complete Trilogy, a combined world pack that celebrated the series' Minecraft Bedrock era.</p><a class="inline-link" href="https://mcpedl.com/" target="_blank" rel="noopener">Visit MCPEDL <span>↗</span></a></div>
+          <span class="archive-date">2022</span>
+          <div><span class="game-tag">THE ORIGINAL TRILOGY</span><h3>COMPLETE TRILOGY</h3><p>The Complete Trilogy gathered the first three entries into one world pack. The original trilogy listing is remembered from 2022; a later MCPEDL archive entry is dated 3 October 2024.</p><a class="inline-link" href="https://mcpedl.com/" target="_blank" rel="noopener">Visit MCPEDL <span>↗</span></a></div>
         </div>
         <div class="archive-entry archive-entry-next">
           <span class="archive-date">NEXT</span>
@@ -55,36 +56,5 @@
     </main>
     <div id="site-footer"></div>
   </div>
-  <style>
-    .archive-hero { min-height: 580px; padding: 155px 12vw 80px; position: relative; display: flex; align-items: center; isolation: isolate; background: #33382f; }
-    .archive-hero-photo { position: absolute; z-index:-2; inset:0; background:url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png") center/cover; filter:saturate(.65); }
-    .archive-hero::after { content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(90deg,rgba(15,18,15,.94),rgba(15,18,15,.62) 65%,rgba(15,18,15,.35)); }
-    .archive-hero-content { max-width:620px; }
-    .archive-hero h1 { margin:23px 0; font-size:clamp(76px,10vw,128px); }
-    .archive-hero-content > p:not(.eyebrow) { max-width:420px; color:rgba(232,228,217,.76); font-size:13px; line-height:1.8; margin-bottom:28px; }
-    .archive-main { background:var(--paper); color:var(--ink); }
-    .archive-lead { display:grid; grid-template-columns:1fr 1fr; gap:8vw; padding:50px 0 65px; }
-    .archive-lead h2 { margin:0; font-size:clamp(66px,8vw,100px); }
-    .archive-lead h2 em { color:#b85e34; }
-    .archive-lead > p { max-width:430px; color:#67695f; font-size:14px; line-height:1.9; }
-    .archive-entry { display:grid; grid-template-columns:110px 1fr; gap:30px; padding:32px 0; border-top:1px solid rgba(21,23,20,.2); }
-    .archive-date { color:#b85e34; font-family:var(--display); font-size:35px; font-weight:800; }
-    .archive-entry h3 { margin:7px 0 12px; font-family:var(--display); font-size:32px; line-height:1; }
-    .archive-entry p { max-width:650px; margin:0; color:#67695f; font-size:12px; line-height:1.9; }
-    .archive-entry .inline-link { margin-top:12px; }
-    .archive-entry-next h3 { color:#b85e34; }
-    .archive-quote { padding:85px 12vw; background:#1d201b; text-align:center; }
-    .archive-quote p { margin:0 0 18px; font-family:var(--display); font-size:clamp(28px,4vw,48px); font-weight:700; }
-    .archive-quote span { color:var(--orange-light); font-size:9px; font-weight:700; letter-spacing:2px; }
-    @media(max-width:680px) {
-      .archive-hero { min-height:560px; padding:130px 7vw 65px; }
-      .archive-hero h1 { font-size:82px; }
-      .archive-lead { grid-template-columns:1fr; gap:20px; padding:36px 0 45px; }
-      .archive-entry { grid-template-columns:65px 1fr; gap:14px; padding:25px 0; }
-      .archive-date { font-size:27px; }
-      .archive-entry h3 { font-size:27px; }
-      .archive-quote { padding:66px 7vw; }
-    }
-  </style>
 </body>
 </html>
