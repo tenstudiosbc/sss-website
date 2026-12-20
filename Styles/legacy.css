@@ -1,5 +1,5 @@
 .archive-hero { min-height:580px; padding:155px 12vw 80px; position:relative; display:flex; align-items:center; isolation:isolate; background:#33382f; }
-.archive-hero-photo { position:absolute; z-index:-2; inset:0; background:url("https://r2.mcpedl.com/users/149399/1713af63b7cced320ae3eef781d659e7.png") center/cover; filter:saturate(.65); }
+.archive-hero-photo { position:absolute; z-index:-2; inset:0; background:url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png") center/cover; filter:saturate(.65); }
 .archive-hero::after { content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(90deg,rgba(15,18,15,.94),rgba(15,18,15,.62) 65%,rgba(15,18,15,.35)); }
 .archive-hero-content { max-width:620px; }
 .archive-hero h1 { margin:23px 0; font-size:clamp(76px,10vw,128px); }
