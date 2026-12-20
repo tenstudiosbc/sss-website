@@ -8,7 +8,11 @@
     if (!response.ok) throw new Error("Unable to load " + fileName + ": HTTP " + response.status);
     target.innerHTML = await response.text();
     target.querySelectorAll('a[href^="/"]').forEach(link => {
-      link.setAttribute("href", root + link.getAttribute("href").replace(/^\/+/, ""));
+      const path = link.getAttribute("href").replace(/^\/+/, "");
+      const destination = root === "../" && path === "Pages/legacy.html"
+        ? "./legacy.html"
+        : root + path;
+      link.setAttribute("href", destination);
     });
   }
   function initialisePage() {
