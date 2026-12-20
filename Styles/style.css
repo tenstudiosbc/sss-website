@@ -84,9 +84,9 @@ button { font: inherit; }
 .game-art { height: clamp(190px, 25vw, 310px); position: relative; overflow: hidden; background-color: #414638; background-size: cover; background-position: center; isolation: isolate; }
 .game-art::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(13,16,13,.7), transparent 55%); }
 .game-art::after { content: ""; position: absolute; inset: 0; border: 1px solid rgba(255,255,255,.12); pointer-events: none; }
-.art-one { background-image: linear-gradient(135deg,rgba(25,39,38,.45),rgba(160,111,67,.15)), url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png"); filter: saturate(.8); }
-.art-two { background-image: linear-gradient(135deg,rgba(25,39,38,.42),rgba(160,111,67,.1)), url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png"); background-position: 35% 55%; }
-.art-three { background-image: linear-gradient(135deg,rgba(25,39,38,.42),rgba(160,111,67,.08)), url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png"); background-position: 75% 55%; }
+.art-one { background-image: repeating-linear-gradient(0deg,transparent 0 24px,rgba(227,224,205,.07) 25px 26px), repeating-linear-gradient(90deg,transparent 0 38px,rgba(227,224,205,.06) 39px 40px), linear-gradient(135deg,#5b6756,#202b2a 76%); }
+.art-two { background-image: linear-gradient(135deg,rgba(25,39,38,.42),rgba(160,111,67,.1)), url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png"); background-position: 50% 55%; }
+.art-three { background-image: radial-gradient(ellipse at 78% 22%,rgba(208,126,76,.52),transparent 24%), radial-gradient(ellipse at 20% 88%,rgba(109,126,105,.46),transparent 32%), linear-gradient(135deg,#313d46,#1a2027 72%); }
 .art-four { display: grid; place-items: center; background: #d9d2bd; }
 .art-four::before { background: radial-gradient(ellipse at center,rgba(235,225,203,.5),rgba(32,35,30,.1)); }
 .sss4-logo { width: min(64%,340px); max-height: 75%; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(0,0,0,.14)); }
