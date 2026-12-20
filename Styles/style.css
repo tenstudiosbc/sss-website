@@ -35,7 +35,7 @@ button { font: inherit; }
 .menu-toggle { display: none; background: none; border: 0; padding: 9px; color: var(--paper); }
 .menu-toggle span { display: block; width: 24px; height: 2px; background: currentColor; margin: 5px 0; transition: transform .2s ease; }
 .hero { min-height: 740px; height: min(840px, 100svh); min-height: 680px; position: relative; display: flex; align-items: center; isolation: isolate; background: #32352b; }
-.hero-image { position: absolute; z-index: -2; inset: 0; background-image: url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png"); background-size: cover; background-position: center 45%; filter: saturate(.78) contrast(1.08); transform: scale(1.015); }
+.hero-image { position: absolute; z-index: -2; inset: 0; background-image: url("https://r2.mcpedl.com/users/149399/1713af63b7cced320ae3eef781d659e7.png"); background-size: cover; background-position: center 45%; filter: saturate(.78) contrast(1.08); transform: scale(1.015); }
 .hero-shade { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(14,17,14,.95) 0%, rgba(14,17,14,.77) 42%, rgba(14,17,14,.14) 100%), linear-gradient(0deg, rgba(14,17,14,.84), transparent 37%); }
 .hero-content { width: min(650px, 75vw); margin: 80px 0 0 12.4vw; }
 .eyebrow, .overline, .section-kicker, .game-tag { margin: 0; font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
@@ -85,7 +85,7 @@ button { font: inherit; }
 .game-art::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(13,16,13,.7), transparent 55%); }
 .game-art::after { content: ""; position: absolute; inset: 0; border: 1px solid rgba(255,255,255,.12); pointer-events: none; }
 .art-one { background-image: repeating-linear-gradient(0deg,transparent 0 24px,rgba(227,224,205,.07) 25px 26px), repeating-linear-gradient(90deg,transparent 0 38px,rgba(227,224,205,.06) 39px 40px), linear-gradient(135deg,#5b6756,#202b2a 76%); }
-.art-two { background-image: linear-gradient(135deg,rgba(25,39,38,.42),rgba(160,111,67,.1)), url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png"); background-position: 50% 55%; }
+.art-two { background-image: linear-gradient(135deg,rgba(25,39,38,.42),rgba(160,111,67,.1)), url("https://r2.mcpedl.com/users/149399/1713af63b7cced320ae3eef781d659e7.png"); background-position: 50% 55%; }
 .art-three { background-image: radial-gradient(ellipse at 78% 22%,rgba(208,126,76,.52),transparent 24%), radial-gradient(ellipse at 20% 88%,rgba(109,126,105,.46),transparent 32%), linear-gradient(135deg,#313d46,#1a2027 72%); }
 .art-four { display: grid; place-items: center; background: #d9d2bd; }
 .art-four::before { background: radial-gradient(ellipse at center,rgba(235,225,203,.5),rgba(32,35,30,.1)); }
@@ -104,7 +104,7 @@ button { font: inherit; }
 .series-note p { margin: 0; color: #a9aa9f; font-size: 10px; line-height: 1.8; }
 .series-note strong { color: var(--paper); }
 .legacy { position: relative; isolation: isolate; background: #4b5040; }
-.legacy-image { position: absolute; z-index: -2; inset: 0; background: url("https://st2.mcpedl.com/submissions/77522/107/20230614121602_1-520x245.png") center/cover; filter: saturate(.6); }
+.legacy-image { position: absolute; z-index: -2; inset: 0; background: url("https://r2.mcpedl.com/users/149399/1713af63b7cced320ae3eef781d659e7.png") center/cover; filter: saturate(.6); }
 .legacy-overlay { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg,rgba(18,21,17,.96) 0%,rgba(18,21,17,.86) 58%,rgba(18,21,17,.55) 100%); }
 .legacy-content { max-width: 850px; }
 .legacy .overline { margin-top: 50px; color: var(--orange-light); }
